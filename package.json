@@ -44,5 +44,8 @@
   "devDependencies": {
     "@theqrl/mldsa87": "^2.1.3",
     "prettier": "^3.6.2"
+  },
+  "overrides": {
+    "ws": "8.23.4"
   }
 }
