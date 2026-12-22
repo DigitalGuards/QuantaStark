@@ -51,6 +51,7 @@
   "overrides": {
     "@theqrl/mldsa87": "$@theqrl/mldsa87",
     "@theqrl/qrl-cryptography": "0.3.3",
-    "@theqrl/wallet.js": "$@theqrl/wallet.js"
+    "@theqrl/wallet.js": "$@theqrl/wallet.js",
+    "ws": "8.23.4"
   }
 }
